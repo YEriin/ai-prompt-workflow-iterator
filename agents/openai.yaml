@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 提示词与工作流迭代"
+  short_description: "审查、诊断和精简 AI 提示词，改进定时任务与 Agent 工作流并验证效果"
+  default_prompt: "请用 $ai-prompt-workflow-iterator 诊断或优化这个 AI 任务、Prompt 或工作流，明确需要保留的行为，提出最小有效改动并设计相应的验证方法。"
